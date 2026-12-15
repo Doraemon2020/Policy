@@ -8,6 +8,5 @@ PROCESS-NAME,CrashReporter.exe
 DOMAIN-SUFFIX,googleapis.com
 DOMAIN-SUFFIX,googleapis.cn
 #DOMAIN-REGEX,^time[0-9]+\.cloud\.tencent\.com$
-AND,((OR,((PROCESS-NAME,FTNN.exe),(PROCESS-NAME,cn.futu.trader),(PROCESS-NAME,CrashReporter.exe))),(OR,((DOMAIN-SUFFIX,futunn.com),(DOMAIN-REGEX,^time[0-9]+\.cloud\.tencent\.com$))))
-
+AND,((OR,((PROCESS-NAME,FTNN.exe),(PROCESS-NAME,cn.futu.trader))),(DOMAIN-REGEX,^time[0-9]+\.cloud\.tencent\.com$))
 
